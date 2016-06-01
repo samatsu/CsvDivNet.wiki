@@ -21,7 +21,7 @@ GUIモードは単純に CsvDivNet.exe を起動します。CUIで使用した�
 ### 3.1 Window Application
 CsvDivNet.exe を実行すると次の画面が表示されます。
 
-![Window Mode](http://www.pine4.net/AppImage/UserFiles/Images/Tools/CsvDivNetV2/ScreenShot.png)
+![Window Mode](https://raw.githubusercontent.com/wiki/samatsu/CsvDivNet/imgs/ScreenShot.png)
 
 * 分割ファイル
 
