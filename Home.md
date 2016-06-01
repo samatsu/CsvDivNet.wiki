@@ -18,5 +18,35 @@
 ## How to use
 GUIモードは単純に CsvDivNet.exe を起動します。CUIで使用したい場合は、 CsvDivNet.Cli.exe (Command line interface) を実行します。
 
-### Windowアプリケーション
-CsvDivNet.exe を実行すると次の画面が表示されます。下図はWindows 7の場合です。
+![Window Mode](http://www.pine4.net/AppImage/UserFiles/Images/Tools/CsvDivNetV2/ScreenShot.png)
+
+### Window Application
+CsvDivNet.exe を実行すると次の画面が表示されます。
+
+### Command line interface
+GUIと同じ操作をコマンドラインから実現できます。簡単な使い方を説明します。
+
+ヘルプを表示する場合は次のようにコマンドを入力します。
+
+```
+CsvDivNet.Cli.exe /help
+```
+
+各項目について詳細なオプションを指定して分割を行えますが骨の折れる作業です。そこで、GUIで分割が成功した時にexeのフォルダに作成されるconfig.xml をベースとして動的に変化のある項目のみをコマンドラインオプションで指定する方法を推奨します。
+
+GUI画面で成功した設定と同じ内容で 分割する場合は次のコマンドを使用します。
+
+```
+CsvDivNet.exe /config:.\config.xml 
+```
+
+入力ファイルのみをconfig.xml の内容から上書きして分割処理を行う場合は次のようにコマンドを使用します。
+
+```
+CsvDivNet.exe /config:.\config.xml /inputfile:C:\work\hugedata.csv
+```
+
+コマンドラインオプションは細かく各オプションを設定するのではなく、GUIで作成したconfig ファイルをベースとして変更箇所のみをオプションで指定して分割を行う運用を想定しています。
+
+
+
