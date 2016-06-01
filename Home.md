@@ -23,7 +23,7 @@ CsvDivNet.exe を実行すると次の画面が表示されます。
 
 ![Window Mode](https://raw.githubusercontent.com/wiki/samatsu/CsvDivNet/imgs/ScreenShot.png)
 
-* 分割ファイル
+* 分割対象ファイル
 
 分割対象ファイルを指定します。右端のボタンをクリックしてファイル選択ダイアログを使用してファイルを選択できます。
 ドラッグアンドドロップでファイルを指定できます。 
