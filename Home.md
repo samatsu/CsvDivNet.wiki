@@ -1,11 +1,11 @@
 # CSV分割ツール
-## Introduction
+## 1 Introduction
 以前作っていたCsvDivNetのプログラムをベースとしたCSV分割ツールを公開します。このツールの変わった特徴として、外部ファイルに定義されているヘッダを分割しがら差し込む機能があります。巨大なCSVファイルを分割する機会があればご利用ください。
 
 また、ツールを公開していたサイトで、コマンドプロンプトが表示される理由を何度か尋ねられることがあったので、プロジェクトを分割し、コンソールアプリケーションとWindowアプリケーションを分けました。使い方事体はほとんど変わりありません。
 /console オプションが廃止されています。互換性のためにエラーが起きないようにしていますが、指定してもしなくても関係ありません。
 
-## Functions
+## 2 Functions
 次の機能を実装しています。
 * GUI を使用したCSVファイル分割処理
 * GUIを使用しないコマンドラインからCSVファイル分割処理
@@ -15,8 +15,11 @@
 * ファイルの文字コードにShift-JIS, UTF-8, Unicode, Euc-JP をサポート
 * 出力ファイル名形式を選択可能。
 
-## How to use
+## 3 How to use
 GUIモードは単純に CsvDivNet.exe を起動します。CUIで使用したい場合は、 CsvDivNet.Cli.exe (Command line interface) を実行します。
+
+### 3.1 Window Application
+CsvDivNet.exe を実行すると次の画面が表示されます。
 
 ![Window Mode](http://www.pine4.net/AppImage/UserFiles/Images/Tools/CsvDivNetV2/ScreenShot.png)
 
@@ -94,10 +97,7 @@ GUIモードは単純に CsvDivNet.exe を起動します。CUIで使用した�
 
 画面を閉じます。
 
-### Window Application
-CsvDivNet.exe を実行すると次の画面が表示されます。
-
-### Command line interface
+### 3.2 Command line interface
 GUIと同じ操作をコマンドラインから実現できます。簡単な使い方を説明します。
 
 ヘルプを表示する場合は次のようにコマンドを入力します。
