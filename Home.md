@@ -7,6 +7,7 @@
 
 ### 必要なソフトウェア
 CsvDivNetを動作させるには .NET 4.5 がインストールされている必要があります。
+.NET 4.0用のツールは[こちら](https://www.pine4.net/Memo/Article/Archives/428)からダウンロードできます。
 
 ## 2 Functions
 次の機能を実装しています。
